@@ -57,7 +57,9 @@ The iframe uses `loading="lazy"`, so on a phone it connects to Google only when 
 
 ## Stage switches
 
-Stage 1 (from 1 Dec 2026) is what is in the files. Both languages, both pages (`index.html`, `de/index.html`):
+**Now (2026-12-01, A-MKT-OQ9, audience before the crowdfund):** every GoFundMe element is hidden: the hero button is commented out, and the update link and section 6 carry `hidden`. They come back only when the crowdfund starts, and the date for that is set in the project's tasks.html. Until 18 Dec the hero has no button. On Demo 1 day the itch.io demo button is uncommented as the main button.
+
+Stage 1 below is the GoFundMe stage, for when the crowdfund starts. Both languages, both pages (`index.html`, `de/index.html`):
 
 | Stage | Section 1 main button | Second button | Section 6 | Section 7 |
 | --- | --- | --- | --- | --- |
