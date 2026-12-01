@@ -10,4 +10,4 @@ Mit den Zifferntasten springst du sofort zwischen den Plätzen im Boot. Du stehs
 
 In Demo 1 jagst du einen Geleitzug und seine Sicherung. Du beginnst aufgetaucht mit einer älteren Kontaktmeldung, planst mit deinem Navigator einen Abfangkurs, findest einen Frachter und greifst ihn an. Dann musst du die Eskorte überleben, die dich jagt.
 
-Das Spiel entsteht bei salsquared, einem unabhängigen Entwickler, auf Englisch und Deutsch. Es erscheint zuerst auf Steam im Early Access, nach der kostenlosen Demo 1 (0.1.0) ab dem 1. Dezember 2026. Das große geplante Feature ist der Mehrspielermodus: gemeinsam mit Freunden ein Boot zu führen. Er ist für später geplant, aber nicht versprochen.
+Das Spiel entsteht bei salsquared, einem unabhängigen Entwickler, auf Englisch und Deutsch. Es erscheint zuerst auf Steam im Early Access, nach der kostenlosen Demo 1 (0.1.0) ab dem 18. Dezember 2026. Das große geplante Feature ist der Mehrspielermodus: gemeinsam mit Freunden ein Boot zu führen. Er ist für später geplant, aber nicht versprochen.

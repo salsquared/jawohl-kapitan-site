@@ -8,4 +8,4 @@ The number keys cut instantly between positions on the boat. You stand in the co
 
 In Demo 1 you hunt a convoy and its escort. You start on the surface with an old contact report, plan an intercept with your navigator, find a merchant ship and attack it. Then you have to survive the escort that comes for you.
 
-The game is made by salsquared, one independent developer, in English and German. It comes first to Steam in Early Access, after the free Demo 1 (0.1.0) from 1 December 2026. The big feature we plan is multiplayer: commanding a boat together with friends. It is planned for later, but it is not promised.
+The game is made by salsquared, one independent developer, in English and German. It comes first to Steam in Early Access, after the free Demo 1 (0.1.0) from 18 December 2026. The big feature we plan is multiplayer: commanding a boat together with friends. It is planned for later, but it is not promised.
