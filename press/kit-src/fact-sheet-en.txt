@@ -1,6 +1,6 @@
 Title: Jawohl Kapitän
 Developer: salsquared (an independent developer)
-Genre: World War II submarine command
+Genre: U-boat captain simulator (World War II)
 Platform: Windows PC
 Engine: Unreal Engine 5
 Release: Steam Early Access, date not set. The free Demo 1 (0.1.0) from 18 December 2026.

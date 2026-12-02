@@ -2,7 +2,7 @@ Translation draft, pending native check.
 
 Titel: Jawohl Kapitän
 Entwickler: salsquared (ein unabhängiger Entwickler)
-Genre: U-Boot-Kommandospiel im Zweiten Weltkrieg
+Genre: U-Boot-Kapitänssimulator (Zweiter Weltkrieg)
 Plattform: Windows-PC
 Engine: Unreal Engine 5
 Erscheinen: Steam Early Access, Termin offen. Die kostenlose Demo 1 (0.1.0) ab dem 18. Dezember 2026.

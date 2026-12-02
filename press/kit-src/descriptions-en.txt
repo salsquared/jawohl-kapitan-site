@@ -1,5 +1,5 @@
 SHORT
-Jawohl Kapitän is a World War II submarine game where you are the captain. As the captain of a Type VII U-boat you give an order, your crew answers and carries it out, and the number keys cut between positions on the boat. Hunt a guarded convoy, and survive its escort.
+Jawohl Kapitän is a World War II U-boat captain simulator. As the captain of a Type VII U-boat you give an order, your crew answers and carries it out, and the number keys cut between positions on the boat. Hunt a guarded convoy, and survive its escort.
 
 LONG
 Jawohl Kapitän puts you in the captain's place on a Type VII U-boat in the Second World War. You command the boat: where it steers, what it aims at and when it fires. Your crew answers and carries out your orders. That is the whole game: what you order, to whom, and when.

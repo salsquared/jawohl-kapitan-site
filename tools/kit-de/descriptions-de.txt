@@ -1,7 +1,7 @@
 Translation draft, pending native check.
 
 SHORT
-Jawohl Kapitän ist ein U-Boot-Spiel im Zweiten Weltkrieg, in dem du der Kapitän bist. Als Kapitän eines U-Boots vom Typ VII gibst du einen Befehl, die Besatzung antwortet und führt ihn aus, und mit den Zifferntasten wechselst du zwischen den Plätzen im Boot. Jage einen gesicherten Geleitzug und überlebe seine Eskorte.
+Jawohl Kapitän ist ein U-Boot-Kapitänssimulator im Zweiten Weltkrieg. Als Kapitän eines U-Boots vom Typ VII gibst du einen Befehl, die Besatzung antwortet und führt ihn aus, und mit den Zifferntasten wechselst du zwischen den Plätzen im Boot. Jage einen gesicherten Geleitzug und überlebe seine Eskorte.
 
 LONG
 Jawohl Kapitän setzt dich im Zweiten Weltkrieg auf den Platz des Kapitäns eines U-Boots vom Typ VII. Du befehligst das Boot: wohin es steuert, worauf es zielt und wann es feuert. Deine Besatzung antwortet und führt deine Befehle aus. Das ist das ganze Spiel: was du befiehlst, wem und wann.
